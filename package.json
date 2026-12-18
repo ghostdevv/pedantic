@@ -26,7 +26,7 @@
 	"devDependencies": {
 		"@e18e/eslint-plugin": "0.8.1",
 		"changelogen": "0.6.2",
-		"oxlint": "1.97.0",
+		"oxlint": "1.98.0",
 		"oxlint-tsgolint": "7.0.2009"
 	},
 	"peerDependencies": {
